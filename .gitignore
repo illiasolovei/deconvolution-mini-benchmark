@@ -11,4 +11,5 @@ venv/
 
 .DS_Store
 .idea/
+.virtual_documents/
 .vscode/.virtual_documents/
