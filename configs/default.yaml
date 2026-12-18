@@ -1,0 +1,19 @@
+seed: 0
+data_dir: data
+results_dir: results
+figures_dir: figures
+
+ref_fraction: 0.5
+n_markers_per_type: 50
+
+n_mixtures: 200
+n_cells: 1000
+dirichlet_alpha: 1.0
+
+sigmas: [0.0, 0.1, 0.25, 0.5, 1.0]
+methods: [ols_clip, nnls, wnnls]
+scatter_sigma: 0.5
+table_sigma: 0.25
+
+s2_sigma: 0.0
+s2_heatmap_method: nnls
